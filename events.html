@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Events - Local Event Calendar</title>
+    <link rel="stylesheet" href="project.css">
+</head>
+<body>
+
+<header>
+    <h1>Local Event Calendar</h1>
+    <p>Manage All Local Events</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="register.html">Register</a>
+    <a href="login.html">Login</a>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="events.html">Events</a>
+    <a href="admin.html">Admin</a>
+</nav>
+
+<main>
+
+    <section>
+        <h2>Add New Event</h2>
+
+        <form id="eventForm">
+
+            <label>Event Name</label>
+            <input type="text" id="eventName"
+                placeholder="Enter event name" required>
+
+            <label>Category</label>
+            <select id="eventCategory" required>
+                <option value="">Select Category</option>
+                <option value="Education">Education</option>
+                <option value="Sports">Sports</option>
+                <option value="Cultural">Cultural</option>
+                <option value="Technology">Technology</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <label>Event Date</label>
+            <input type="date" id="eventDate" required>
+
+            <label>Event Time</label>
+            <input type="time" id="eventTime" required>
+
+            <label>Location</label>
+            <input type="text" id="eventLocation"
+                placeholder="Enter location" required>
+
+            <label>Description</label>
+            <textarea id="eventDescription"
+                placeholder="Enter event description" required></textarea>
+
+            <label>Status</label>
+            <select id="eventStatus" required>
+                <option value="upcoming">Upcoming</option>
+                <option value="completed">Completed</option>
+                <option value="cancelled">Cancelled</option>
+            </select>
+
+            <button type="submit">Add Event</button>
+
+        </form>
+    </section>
+
+    <section>
+        <h2>Search Events</h2>
+
+        <form id="searchForm">
+
+            <input type="text" id="searchEvent"
+                placeholder="Search event name">
+
+            <select id="filterCategory">
+                <option value="">All Categories</option>
+                <option value="Education">Education</option>
+                <option value="Sports">Sports</option>
+                <option value="Cultural">Cultural</option>
+                <option value="Technology">Technology</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <button type="submit">Search</button>
+
+            <button type="button" onclick="displayEvents()">
+                Show All Events
+            </button>
+
+        </form>
+    </section>
+
+    <section>
+        <h2>All Events</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Category</th>
+                    <th>Date</th>
+                    <th>Time</th>
+                    <th>Location</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="eventList"></tbody>
+        </table>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 Local Event Calendar</p>
+</footer>
+
+<script src="project.js"></script>
+
+</body>
+</html>

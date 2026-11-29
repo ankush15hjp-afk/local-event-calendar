@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin - Local Event Calendar</title>
+    <link rel="stylesheet" href="project.css">
+</head>
+<body>
+
+<header>
+    <h1>Local Event Calendar</h1>
+    <p>Admin Panel</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="register.html">Register</a>
+    <a href="login.html">Login</a>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="events.html">Events</a>
+    <a href="admin.html">Admin</a>
+</nav>
+
+<main>
+
+    <section>
+        <h2>Admin Dashboard</h2>
+
+        <h3>Manage Events</h3>
+        <p>View, edit and delete events from the Events page.</p>
+
+        <a href="events.html">
+            <button>Manage Events</button>
+        </a>
+    </section>
+
+    <section>
+        <h2>Registered Users</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Role</th>
+                </tr>
+            </thead>
+
+            <tbody id="userList"></tbody>
+        </table>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 Local Event Calendar</p>
+</footer>
+
+<script src="project.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard - Local Event Calendar</title>
+    <link rel="stylesheet" href="project.css">
+</head>
+<body>
+
+<header>
+    <h1>Local Event Calendar</h1>
+    <p>Dashboard</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="register.html">Register</a>
+    <a href="login.html">Login</a>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="events.html">Events</a>
+    <a href="admin.html">Admin</a>
+</nav>
+
+<main>
+    <section>
+        <h2>Event Dashboard</h2>
+
+        <div class="dashboard">
+
+            <div class="box">
+                <h3>Total Events</h3>
+                <h2 id="totalEvents">0</h2>
+            </div>
+
+            <div class="box">
+                <h3>Upcoming Events</h3>
+                <h2 id="upcomingEvents">0</h2>
+            </div>
+
+            <div class="box">
+                <h3>Completed Events</h3>
+                <h2 id="completedEvents">0</h2>
+            </div>
+
+            <div class="box">
+                <h3>Cancelled Events</h3>
+                <h2 id="cancelledEvents">0</h2>
+            </div>
+
+        </div>
+
+        <h3>Event Completion Progress</h3>
+
+        <div class="progress">
+            <div id="reportProgress"></div>
+        </div>
+
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Local Event Calendar</p>
+</footer>
+
+<script src="project.js"></script>
+
+</body>
+</html>
